@@ -1,201 +1,201 @@
 {
- "collected_at": "2026-11-23T06:35:36",
+ "collected_at": "2026-11-30T07:06:01",
  "hf": {
   "status": "ok:30 sort=trendingScore",
   "tag_freq": {
-   "image-text-to-text": 12,
-   "unknown": 5,
+   "image-text-to-text": 8,
+   "text-generation": 6,
+   "unknown": 3,
+   "text-to-image": 3,
+   "image-to-image": 2,
    "audio-to-audio": 2,
-   "text-to-image": 2,
-   "text-generation": 2,
-   "depth-estimation": 1,
-   "text-to-video": 1,
    "image-to-video": 1,
-   "text-to-speech": 1,
+   "image-to-text": 1,
+   "depth-estimation": 1,
+   "image-text-to-video": 1,
    "mask-generation": 1,
-   "image-to-image": 1,
-   "image-segmentation": 1
+   "automatic-speech-recognition": 1
   },
   "trending": [
    {
     "id": "thinkingmachines/Inkling-2-Mini",
     "pipeline": "image-text-to-text",
-    "downloads": 23543,
-    "likes": 5117
+    "downloads": 211843,
+    "likes": 6802
+   },
+   {
+    "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+    "pipeline": "text-generation",
+    "downloads": 554366,
+    "likes": 894
    },
    {
     "id": "unsloth/Inkling-2-Mini-GGUF",
     "pipeline": "image-text-to-text",
-    "downloads": 805993,
-    "likes": 932
+    "downloads": 3926671,
+    "likes": 1760
    },
    {
-    "id": "inworld/voice-isolator",
-    "pipeline": "audio-to-audio",
-    "downloads": 0,
-    "likes": 654
+    "id": "SulphurAI/Sulphur-3",
+    "pipeline": "unknown",
+    "downloads": 888085,
+    "likes": 1531
    },
    {
-    "id": "tencent/Hy4-flash",
-    "pipeline": "image-text-to-text",
-    "downloads": 6617,
-    "likes": 627
+    "id": "Lightricks/LTX-2.5",
+    "pipeline": "image-to-video",
+    "downloads": 3063511,
+    "likes": 13998
    },
    {
-    "id": "harness-hub/Qwen3.8-27B-pi-adapted",
-    "pipeline": "image-text-to-text",
-    "downloads": 2831,
-    "likes": 998
+    "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+    "pipeline": "image-to-image",
+    "downloads": 1744,
+    "likes": 428
+   },
+   {
+    "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+    "pipeline": "text-generation",
+    "downloads": 139677,
+    "likes": 433
+   },
+   {
+    "id": "llamaindex/OCRia-nano-1",
+    "pipeline": "image-to-text",
+    "downloads": 12632,
+    "likes": 463
    },
    {
     "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
     "pipeline": "image-text-to-text",
-    "downloads": 129693,
-    "likes": 528
+    "downloads": 1470331,
+    "likes": 1172
    },
    {
-    "id": "higurashi-ai/Haru-4B",
+    "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
+    "pipeline": "text-to-image",
+    "downloads": 2331,
+    "likes": 453
+   },
+   {
+    "id": "inworld/voice-isolator",
     "pipeline": "audio-to-audio",
-    "downloads": 8608,
-    "likes": 904
+    "downloads": 25148,
+    "likes": 1089
+   },
+   {
+    "id": "baidu/ERNIE-5.5-Flash-Preview",
+    "pipeline": "text-generation",
+    "downloads": 4711,
+    "likes": 473
    },
    {
     "id": "apple/DepthPro2",
     "pipeline": "depth-estimation",
     "downloads": 0,
-    "likes": 363
+    "likes": 1431
+   },
+   {
+    "id": "orcarouter/Inkling-2-Mini-abliterated-GGUF",
+    "pipeline": "text-generation",
+    "downloads": 25915,
+    "likes": 421
+   },
+   {
+    "id": "inclusionAI/Ling-3.2-air",
+    "pipeline": "unknown",
+    "downloads": 3077,
+    "likes": 370
+   },
+   {
+    "id": "strata-engine/Inkling-2-Mini-Strata",
+    "pipeline": "image-text-to-text",
+    "downloads": 5571,
+    "likes": 390
    },
    {
     "id": "Qwen/Qwen3.8-27B",
     "pipeline": "image-text-to-text",
-    "downloads": 6297396,
-    "likes": 20952
+    "downloads": 5507087,
+    "likes": 22083
    },
    {
-    "id": "sensenova/SenseNova-Loop-9B",
-    "pipeline": "image-text-to-text",
-    "downloads": 1863,
-    "likes": 568
-   },
-   {
-    "id": "apple/FastFrames-L",
-    "pipeline": "text-to-video",
+    "id": "sand-ai/MAGI-2-preview",
+    "pipeline": "image-text-to-video",
     "downloads": 0,
-    "likes": 545
+    "likes": 464
    },
    {
-    "id": "SulphurAI/Sulphur-3",
-    "pipeline": "unknown",
-    "downloads": 78931,
-    "likes": 809
-   },
-   {
-    "id": "Lightricks/LTX-2.5",
-    "pipeline": "image-to-video",
-    "downloads": 2993088,
-    "likes": 13093
-   },
-   {
-    "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+    "id": "inclusionAI/Ming-Image-0.2-Design",
     "pipeline": "text-to-image",
-    "downloads": 381769,
-    "likes": 817
+    "downloads": 923,
+    "likes": 294
    },
    {
-    "id": "meituan-longcat/LongCat-Video-Avatar-1.6",
-    "pipeline": "unknown",
-    "downloads": 3483,
-    "likes": 445
-   },
-   {
-    "id": "MiniMaxAI/MiniMax-H3-Image",
-    "pipeline": "text-to-image",
-    "downloads": 952024,
-    "likes": 1789
-   },
-   {
-    "id": "maxwell-model/Maxwell-V1-Flash",
-    "pipeline": "text-generation",
-    "downloads": 3317,
-    "likes": 365
-   },
-   {
-    "id": "RadixArk/DaisyRose-27B",
+    "id": "nari-labs/Qwen3.8-27B-NariQ-GGUF",
     "pipeline": "image-text-to-text",
-    "downloads": 1815,
-    "likes": 318
+    "downloads": 43939,
+    "likes": 323
    },
    {
-    "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
-    "pipeline": "image-text-to-text",
-    "downloads": 1827784,
-    "likes": 3580
+    "id": "higurashi-ai/Haru-4B",
+    "pipeline": "audio-to-audio",
+    "downloads": 11803,
+    "likes": 1223
    },
    {
     "id": "facebook/sam-3d-body-dinov3",
     "pipeline": "unknown",
-    "downloads": 18709,
-    "likes": 1740
-   },
-   {
-    "id": "Sentinel7/h3",
-    "pipeline": "unknown",
-    "downloads": 0,
-    "likes": 1246
-   },
-   {
-    "id": "n4ze3m/tiny-voca",
-    "pipeline": "text-to-speech",
-    "downloads": 10768,
-    "likes": 427
-   },
-   {
-    "id": "facebook/sam3",
-    "pipeline": "mask-generation",
-    "downloads": 1806893,
-    "likes": 7266
-   },
-   {
-    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-    "pipeline": "image-text-to-text",
-    "downloads": 515306,
-    "likes": 5926
-   },
-   {
-    "id": "thinkingmachines/Inkling-2-Small",
-    "pipeline": "image-text-to-text",
-    "downloads": 48974,
-    "likes": 750
-   },
-   {
-    "id": "unsloth/Qwen3.8-27B-GGUF",
-    "pipeline": "unknown",
-    "downloads": 7683660,
-    "likes": 6368
+    "downloads": 22652,
+    "likes": 2317
    },
    {
     "id": "black-forest-labs/flux-3-image-klein-comfy",
     "pipeline": "image-to-image",
-    "downloads": 950169,
-    "likes": 3756
+    "downloads": 827872,
+    "likes": 4929
    },
    {
-    "id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB",
+    "id": "facebook/sam3",
+    "pipeline": "mask-generation",
+    "downloads": 1675720,
+    "likes": 8539
+   },
+   {
+    "id": "KRAFTON/Raon-1-mini",
     "pipeline": "text-generation",
-    "downloads": 203420,
-    "likes": 778
+    "downloads": 2243,
+    "likes": 260
    },
    {
-    "id": "briaai/RMBG-3.0",
-    "pipeline": "image-segmentation",
-    "downloads": 225,
-    "likes": 339
-   },
-   {
-    "id": "huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF",
+    "id": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
     "pipeline": "image-text-to-text",
-    "downloads": 4534445,
-    "likes": 2523
+    "downloads": 1976924,
+    "likes": 4549
+   },
+   {
+    "id": "chatrlabs/Qwen-Image-2.1-Uncensored-Omni-Quantized",
+    "pipeline": "text-to-image",
+    "downloads": 677672,
+    "likes": 1146
+   },
+   {
+    "id": "Aleph-Alpha/Kolibri-1.1",
+    "pipeline": "text-generation",
+    "downloads": 2357,
+    "likes": 254
+   },
+   {
+    "id": "ai-sage/GigaAM-v4",
+    "pipeline": "automatic-speech-recognition",
+    "downloads": 3352,
+    "likes": 96
+   },
+   {
+    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "pipeline": "image-text-to-text",
+    "downloads": 553656,
+    "likes": 6933
    }
   ]
  },
@@ -217,7 +217,7 @@
   "hot_ai_stories": [
    {
     "title": "Ask HN: What are the most useful, concrete AI skills to independently learn?",
-    "points": 95,
+    "points": 96,
     "url": null
    },
    {
@@ -236,18 +236,18 @@
     "url": "https://the-decoder.com/openais-isolated-ai-agents-found-ways-to-talk-to-each-other-through-cpu-cache/"
    },
    {
-    "title": "R/open source bans all solo projects and projects using LLMs",
-    "points": 90,
-    "url": "https://www.reddit.com/r/opensource/comments/1xelcuf/your_tokens_arent_valuable_no_more_ai"
-   },
-   {
     "title": "Launch HN: Rivet (YC W23) – Scale and Orchestrate Agents on S3",
     "points": 123,
     "url": "https://github.com/rivet-dev/rivet"
    },
    {
     "title": "Show HN: Mastra Factory, the open-source software factory we use to build Mastra",
-    "points": 158,
+    "points": 160,
+    "url": null
+   },
+   {
+    "title": "Launch HN: Versine (YC F26) – MCP to send and receive money",
+    "points": 112,
     "url": null
    }
   ],
