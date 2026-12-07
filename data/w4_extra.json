@@ -1,91 +1,91 @@
 {
- "collected_at": "2026-11-30T07:06:03",
+ "collected_at": "2026-12-07T07:04:56",
  "arxiv": {
   "status": "ok:12",
   "papers": [
    {
-    "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
-    "date": "2026-11-27",
-    "authors": "Sohee Yang, Selcuk Gun, Nora Kassner",
-    "summary": "As agents improve, users delegate increasingly complex tasks involving sequences of tool calls across multiple services. These requests are often incomplete or constrained, requiring agents to ask for",
-    "link": "https://arxiv.org/abs/2611.37957v1"
+    "title": "Predicting Final Model Behavior with Function Coordinates is Feasible",
+    "date": "2026-12-04",
+    "authors": "George Stoica, Yashas Samaga, Ali Farhadi",
+    "summary": "Forecasting a model's final performance from partial training trajectories can reduce the cost of large-scale pretraining. Existing approaches typically predict aggregate metrics such as accuracy or l",
+    "link": "https://arxiv.org/abs/2612.07984v1"
    },
    {
-    "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
-    "date": "2026-11-27",
-    "authors": "Anqi Li, Yijia Weng, Yang You",
-    "summary": "A robot in a household faces heterogeneous uncertainty: unknown object locations, unstated arrangement preferences, and a housemate who might move things by unclear habits. Such settings require plann",
-    "link": "https://arxiv.org/abs/2611.37955v1"
+    "title": "AOPSI: Assisted On-Policy Self-Improvement for World Action Models",
+    "date": "2026-12-04",
+    "authors": "Jaden Park, Yiqun Mei, Yong Jae Lee",
+    "summary": "Robot learning relies heavily on expert demonstrations, which are costly to collect and often limited in diversity. Consequently, World Action Models (WAMs) trained on these demonstrations suffer from",
+    "link": "https://arxiv.org/abs/2612.07980v1"
    },
    {
-    "title": "Local Matters: Calibration Requirements in Online Conformal Forecasting",
-    "date": "2026-11-27",
-    "authors": "Manush Sanchela, Pritam Anand",
-    "summary": "This paper emphasizes the significance of the Local Calibration Requirement (LCR) for probabilistic forecasting models used in real-time, risk-aware decision support. We first formalize different gran",
-    "link": "https://arxiv.org/abs/2611.37953v1"
+    "title": "Manifold-Weighted Neural Networks",
+    "date": "2026-12-04",
+    "authors": "Junyu Ren, Lek-Heng Lim",
+    "summary": "We establish universal approximation for neural networks whose weight matrices take values in matrix manifolds. The nonlinear matrix manifolds considered here arise as orbits of classical Lie group ac",
+    "link": "https://arxiv.org/abs/2612.07950v1"
    },
    {
-    "title": "Native Position Reindexing for Sparse Attention",
-    "date": "2026-11-27",
-    "authors": "Lei Zhu, Zexuan Qiu, Zhiwei Li",
-    "summary": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodi",
-    "link": "https://arxiv.org/abs/2611.37952v1"
+    "title": "PANAME: An Open-Source Library for Evaluating the Privacy of AI Models",
+    "date": "2026-12-04",
+    "authors": "Raphaël Couronné, Nicolas Berkouk, Benoît Marion",
+    "summary": "We introduce PANAME (Privacy AuditiNg of AI ModEls), an open-source Python library to evaluate the privacy of AI models. PANAME provides a unified and modular framework based on model wrappers, suppor",
+    "link": "https://arxiv.org/abs/2612.07943v1"
    },
    {
-    "title": "CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation",
-    "date": "2026-11-27",
-    "authors": "Yaobo Liang, Lin Luo, Chengtang Yao",
-    "summary": "Since the emergence of vision-language-action (VLA) models, research in generalist robot manipulation has increasingly focused on more complex models, incorporating diverse priors and broader modeling",
-    "link": "https://arxiv.org/abs/2611.37948v1"
+    "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+    "date": "2026-12-04",
+    "authors": "Dongwon Kim, Yeho Gwon, Gawon Seo",
+    "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perce",
+    "link": "https://arxiv.org/abs/2612.07941v1"
    },
    {
-    "title": "Agnostic Online Learning with Reliable Abstention",
-    "date": "2026-11-27",
-    "authors": "Omar Montasser",
-    "summary": "We study online learning in the adversarial injection model (Goel, Hanneke, Moran, and Shetty, 2023), where each instance is either drawn i.i.d. from an unknown distribution or is an arbitrary adversa",
-    "link": "https://arxiv.org/abs/2611.37947v1"
+    "title": "BioGait: Biomechanically Informed Spatiotemporal Representation for Parkinsonian Gait Assessment",
+    "date": "2026-12-04",
+    "authors": "Jinrui Fang, Mingke Tian, Zijie Liu",
+    "summary": "Automated Parkinsonian gait scoring must accommodate differences in patient populations and recording conditions to support assessment across institutions. Pretrained motion encoders provide reusable ",
+    "link": "https://arxiv.org/abs/2612.07929v1"
    },
    {
-    "title": "PocketRL: Training a 7B Language Model with Reinforcement Learning on One RTX 5090",
-    "date": "2026-11-27",
-    "authors": "Stephen Chung, Wenyu Du",
-    "summary": "It is now common to post-train large language models with reinforcement learning with verifiable rewards (RLVR), but its heavy memory use, and hence high cost, is an important bottleneck for RLVR rese",
-    "link": "https://arxiv.org/abs/2611.37942v1"
+    "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+    "date": "2026-12-04",
+    "authors": "Xinyu Guo, Zelin Zhao, Cassie S. Mitchell",
+    "summary": "We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budg",
+    "link": "https://arxiv.org/abs/2612.07926v1"
    },
    {
-    "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
-    "date": "2026-11-27",
-    "authors": "Xiaoshen Han, Jiahang Cao, Xinghang Li",
-    "summary": "Everyday manipulation requires both reasoning and dexterity. A robot must interpret vague instructions, distinguish targets from similar distractors, keep track of progress, and plan spatial arrangeme",
-    "link": "https://arxiv.org/abs/2611.37941v1"
+    "title": "Formatting Instructions For Workshop on Neural Network Artifacts as a New Data Modality",
+    "date": "2026-12-04",
+    "authors": "Amartya Hatua",
+    "summary": "Recent work suggests that some language-model representations are especially accessible for verbal report, raising the possibility that models could be trained to faithfully describe their own interna",
+    "link": "https://arxiv.org/abs/2612.07921v1"
    },
    {
-    "title": "What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?",
-    "date": "2026-11-27",
-    "authors": "Nickolay Karlov, Alexey Kravatskiy",
-    "summary": "It is easy to record the loss or weight norm at each step of neural network training. Can one such time series reveal what is changing inside the network? For a scalar quantity $x$ recorded over time,",
-    "link": "https://arxiv.org/abs/2611.37938v1"
+    "title": "AI Agents Can Self-Govern",
+    "date": "2026-12-04",
+    "authors": "Davide Paglieri, Dmitry Nikulin, Michael Dennis",
+    "summary": "AI agent swarms rely on shared infrastructure that enables agents to communicate, coordinate and build on each other's work, but the same infrastructure can also enable collective misbehavior. Agents ",
+    "link": "https://arxiv.org/abs/2612.07908v1"
    },
    {
-    "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
-    "date": "2026-11-27",
-    "authors": "Robin Faro, Antonio Lopardo, Andrea Miele",
-    "summary": "Weight-space programming, the ability to read a network's weights and edit them directly without gradients, is an emerging capability of coding agents. We introduce Bench the Weights, a benchmark that",
-    "link": "https://arxiv.org/abs/2611.37936v1"
+    "title": "Sparse Autoencoder Features Causally Influence Active-Site Token Predictions",
+    "date": "2026-12-04",
+    "authors": "Amartya Hatua, Ashley Nicole Babjac, Adrienne Hoarfrost",
+    "summary": "Protein language models (PLMs) encode rich functional information, yet how this information is organized internally and whether specific features causally drive predictions remain unclear. We study en",
+    "link": "https://arxiv.org/abs/2612.07896v1"
    },
    {
-    "title": "A Quantum Duality for Grokking Transformers",
-    "date": "2026-11-27",
-    "authors": "Yu-An Chen, Henry Liao, Jerry Yao-Chieh Hu",
-    "summary": "We present a quantum duality for Transformers, and use it to study Grokking. This duality originates from the exact correspondence between the kernel formulation of Transformers and coherent-state rep",
-    "link": "https://arxiv.org/abs/2611.37934v1"
+    "title": "Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios",
+    "date": "2026-12-04",
+    "authors": "Jungwon Choi, Juho Lee",
+    "summary": "Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on s",
+    "link": "https://arxiv.org/abs/2612.07894v1"
    },
    {
-    "title": "Sat3D-Bench: Benchmarking Large-Scale 3D Scene Generation from a Single Satellite Image",
-    "date": "2026-11-27",
-    "authors": "Congyi Fan, Dezhi Zhu, Youtian Lin",
-    "summary": "Generating a large-scale 3D urban scene from a single satellite image requires preserving scene-wide layout, surface appearance, and relative vertical structure. Visual plausibility alone does not est",
-    "link": "https://arxiv.org/abs/2611.37929v1"
+    "title": "Distributionally Robust Quantum Kernel Learning under Finite-Shot Measurements",
+    "date": "2026-12-04",
+    "authors": "Duong The Do, Duong Tung Nguyen",
+    "summary": "Robust visual recognition under distribution shift remains challenging, particularly when learning relies on quantum kernels whose acquisition is computationally expensive and subject to finite-shot m",
+    "link": "https://arxiv.org/abs/2612.07891v1"
    }
   ]
  },
@@ -94,53 +94,53 @@
   "libs": [
    {
     "pkg": "openai",
-    "last_month": 382222531,
-    "last_week": 88949681
+    "last_month": 391227592,
+    "last_week": 101268841
    },
    {
     "pkg": "huggingface-hub",
-    "last_month": 296562889,
-    "last_week": 70766423
+    "last_month": 304087374,
+    "last_week": 78516407
    },
    {
     "pkg": "anthropic",
-    "last_month": 208416340,
-    "last_week": 47939329
+    "last_month": 210927201,
+    "last_week": 52889240
    },
    {
     "pkg": "langchain",
-    "last_month": 155200899,
-    "last_week": 36831431
+    "last_month": 157444172,
+    "last_week": 38351995
    },
    {
     "pkg": "transformers",
-    "last_month": 118026000,
-    "last_week": 26135678
+    "last_month": 116406659,
+    "last_week": 29089913
    },
    {
     "pkg": "litellm",
-    "last_month": 104518936,
-    "last_week": 27113031
+    "last_month": 112650166,
+    "last_week": 30402770
    },
    {
     "pkg": "langgraph",
-    "last_month": 59226554,
-    "last_week": 13454141
+    "last_month": 60292060,
+    "last_week": 14975522
    },
    {
     "pkg": "vllm",
-    "last_month": 2848798,
-    "last_week": 743724
+    "last_month": 2815201,
+    "last_week": 663543
    },
    {
     "pkg": "crewai",
-    "last_month": 2467591,
-    "last_week": 559802
+    "last_month": 2464272,
+    "last_week": 588369
    },
    {
     "pkg": "llama-index",
-    "last_month": 1666254,
-    "last_week": 388970
+    "last_month": 1651768,
+    "last_week": 398670
    }
   ]
  }
