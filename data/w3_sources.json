@@ -1,199 +1,198 @@
 {
- "collected_at": "2026-12-21T04:43:50",
+ "collected_at": "2026-12-28T05:25:21",
  "hf": {
   "status": "ok:30 sort=trendingScore",
   "tag_freq": {
    "image-text-to-text": 14,
-   "text-generation": 5,
-   "unknown": 3,
+   "text-generation": 7,
+   "image-to-3d": 2,
    "image-to-image": 2,
-   "image-to-3d": 1,
-   "text-to-audio": 1,
+   "automatic-speech-recognition": 1,
    "image-to-video": 1,
-   "audio-text-to-text": 1,
-   "robotics": 1,
-   "text-to-speech": 1
+   "text-to-speech": 1,
+   "any-to-any": 1,
+   "unknown": 1
   },
   "trending": [
    {
-    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-    "pipeline": "image-text-to-text",
-    "downloads": 121760,
-    "likes": 4358
-   },
-   {
-    "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-    "pipeline": "image-text-to-text",
-    "downloads": 20465,
-    "likes": 2031
-   },
-   {
-    "id": "Qwen/Qwen4-35B-A3B",
-    "pipeline": "image-text-to-text",
-    "downloads": 439362,
-    "likes": 10947
+    "id": "zai-org/GLM-5.4",
+    "pipeline": "text-generation",
+    "downloads": 14124,
+    "likes": 1091
    },
    {
     "id": "meta-models/Muse-Glimmer-1.5-30B",
     "pipeline": "image-text-to-text",
-    "downloads": 14907,
-    "likes": 1124
+    "downloads": 83905,
+    "likes": 2204
    },
    {
-    "id": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+    "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
     "pipeline": "image-text-to-text",
-    "downloads": 5548,
-    "likes": 757
+    "downloads": 52407,
+    "likes": 2986
    },
    {
-    "id": "apple/FLiTo",
-    "pipeline": "image-to-3d",
-    "downloads": 0,
-    "likes": 654
+    "id": "Qwen/Qwen4-35B-A3B",
+    "pipeline": "image-text-to-text",
+    "downloads": 567520,
+    "likes": 12002
    },
    {
-    "id": "LoyalAI/loyal-6gb",
+    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+    "pipeline": "image-text-to-text",
+    "downloads": 235891,
+    "likes": 5340
+   },
+   {
+    "id": "FermionResearch/Neutrino-2",
     "pipeline": "text-generation",
-    "downloads": 265439,
-    "likes": 649
+    "downloads": 12050,
+    "likes": 641
    },
    {
-    "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-    "pipeline": "image-text-to-text",
-    "downloads": 15903735,
-    "likes": 4515
-   },
-   {
-    "id": "unsloth/Qwen4-35B-A3B-GGUF",
-    "pipeline": "image-text-to-text",
-    "downloads": 38873202,
-    "likes": 4479
-   },
-   {
-    "id": "ACE-Music/ACE-Music-V1-Flash",
-    "pipeline": "text-to-audio",
-    "downloads": 11706,
-    "likes": 1287
+    "id": "TelegramMessenger/TinyASR",
+    "pipeline": "automatic-speech-recognition",
+    "downloads": 0,
+    "likes": 691
    },
    {
     "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
     "pipeline": "text-generation",
-    "downloads": 4868,
-    "likes": 492
+    "downloads": 22136,
+    "likes": 1238
    },
    {
-    "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+    "id": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
     "pipeline": "image-text-to-text",
-    "downloads": 950703,
-    "likes": 497
+    "downloads": 1166392,
+    "likes": 605
+   },
+   {
+    "id": "inclusionAI/Ling-3.3-flash",
+    "pipeline": "image-text-to-text",
+    "downloads": 2934,
+    "likes": 454
+   },
+   {
+    "id": "tencent/Hy4.1-flash",
+    "pipeline": "image-text-to-text",
+    "downloads": 6320,
+    "likes": 482
    },
    {
     "id": "Lightricks/LTX-2.5",
     "pipeline": "image-to-video",
-    "downloads": 3420061,
-    "likes": 16546
+    "downloads": 3776294,
+    "likes": 17631
    },
    {
-    "id": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+    "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
     "pipeline": "image-text-to-text",
-    "downloads": 1618145,
-    "likes": 560
+    "downloads": 3765139,
+    "likes": 1090
    },
    {
-    "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-    "pipeline": "image-text-to-text",
-    "downloads": 6218214,
-    "likes": 2568
-   },
-   {
-    "id": "OpenUncensored/DeepSeek-V4.1-Flash-1214-Uncensored",
-    "pipeline": "image-text-to-text",
-    "downloads": 7677,
-    "likes": 739
+    "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+    "pipeline": "text-generation",
+    "downloads": 122439,
+    "likes": 474
    },
    {
     "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
     "pipeline": "image-text-to-text",
-    "downloads": 648849,
-    "likes": 553
+    "downloads": 4688284,
+    "likes": 1259
    },
    {
-    "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-Uncensored-GSQ-RCO-GGUF",
+    "id": "neuphonic/neutts-mini-1",
+    "pipeline": "text-to-speech",
+    "downloads": 9539,
+    "likes": 460
+   },
+   {
+    "id": "LoyalAI/loyal-6gb",
     "pipeline": "text-generation",
-    "downloads": 534671,
-    "likes": 683
+    "downloads": 535811,
+    "likes": 1147
    },
    {
-    "id": "fishaudio/realtime1-mini-thinker",
-    "pipeline": "audio-text-to-text",
-    "downloads": 2030,
-    "likes": 465
+    "id": "apple/FLiTo",
+    "pipeline": "image-to-3d",
+    "downloads": 102513,
+    "likes": 1118
    },
    {
-    "id": "Sandflow/dust-research-v1-9b",
+    "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
     "pipeline": "image-text-to-text",
-    "downloads": 3570,
-    "likes": 433
+    "downloads": 19971665,
+    "likes": 5151
+   },
+   {
+    "id": "unsloth/Qwen4-35B-A3B-GGUF",
+    "pipeline": "image-text-to-text",
+    "downloads": 46486217,
+    "likes": 4958
+   },
+   {
+    "id": "ISTA-DASLab/NemoChonk-Nano-95B-A7B-Preview-GSQ-RCO-GGUF",
+    "pipeline": "image-text-to-text",
+    "downloads": 528057,
+    "likes": 308
+   },
+   {
+    "id": "ISTA-DASLab/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF",
+    "pipeline": "image-text-to-text",
+    "downloads": 2319254,
+    "likes": 363
+   },
+   {
+    "id": "facebook/ActionMeshV2",
+    "pipeline": "image-to-3d",
+    "downloads": 2868,
+    "likes": 384
+   },
+   {
+    "id": "black-forest-labs/flux-3-image-klein-comfy",
+    "pipeline": "image-to-image",
+    "downloads": 1174928,
+    "likes": 6076
+   },
+   {
+    "id": "Zyphra/ZONOS3-Small",
+    "pipeline": "any-to-any",
+    "downloads": 91850,
+    "likes": 277
+   },
+   {
+    "id": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-BF16",
+    "pipeline": "text-generation",
+    "downloads": 7023,
+    "likes": 328
    },
    {
     "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
     "pipeline": "image-to-image",
-    "downloads": 492524,
-    "likes": 1456
+    "downloads": 613972,
+    "likes": 1908
    },
    {
-    "id": "unsloth/NemoChonk-Nano-95B-A7B-Preview-GGUF",
-    "pipeline": "unknown",
-    "downloads": 1597000,
-    "likes": 355
-   },
-   {
-    "id": "SteelmanLabs/Dexter-1-0.8B",
-    "pipeline": "robotics",
-    "downloads": 5021,
-    "likes": 712
-   },
-   {
-    "id": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-NVFP4",
-    "pipeline": "unknown",
-    "downloads": 3690,
-    "likes": 445
-   },
-   {
-    "id": "banyohavlusu23/Qwen4-35B-A3B-Fable-5-Coding-Distilled-GGUF",
+    "id": "Sauers/daughter-eim1",
     "pipeline": "text-generation",
-    "downloads": 599064,
-    "likes": 587
+    "downloads": 2932,
+    "likes": 272
    },
    {
-    "id": "GeneralReasoning/Relic-Y2K-20B-Chat",
-    "pipeline": "text-generation",
-    "downloads": 1697,
-    "likes": 330
-   },
-   {
-    "id": "meta-models/Muse-Glimmer-1.5-30B-GGUF",
+    "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
     "pipeline": "image-text-to-text",
-    "downloads": 600942,
-    "likes": 285
+    "downloads": 7684527,
+    "likes": 2884
    },
    {
-    "id": "naklecha/caramel-2",
-    "pipeline": "text-to-speech",
-    "downloads": 5235,
-    "likes": 372
-   },
-   {
-    "id": "jesdga/Mistral-5-Nano-Basalt",
+    "id": "facebook/sam-3d-body-dinov3",
     "pipeline": "unknown",
-    "downloads": 437163,
-    "likes": 276
-   },
-   {
-    "id": "ideogram-ai/Ideogram-4.6-dev",
-    "pipeline": "image-to-image",
-    "downloads": 10321,
-    "likes": 1442
+    "downloads": 28182,
+    "likes": 4095
    }
   ]
  },
@@ -219,18 +218,23 @@
     "url": "https://drawsolve.com/blog/building-with-ai"
    },
    {
+    "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+    "points": 198,
+    "url": "https://github.com/thom-heinrich/piratecontextprotocol"
+   },
+   {
     "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-    "points": 83,
+    "points": 84,
     "url": null
    },
    {
     "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-    "points": 131,
+    "points": 132,
     "url": null
    },
    {
-    "title": "Show HN: Mastra Factory, the open-source software factory we use to build Mastra",
-    "points": 160,
+    "title": "Ask HN: AI Labs, are there adults in the room?",
+    "points": 87,
     "url": null
    }
   ],

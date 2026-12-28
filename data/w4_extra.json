@@ -1,91 +1,91 @@
 {
- "collected_at": "2026-12-21T04:43:52",
+ "collected_at": "2026-12-28T05:25:23",
  "arxiv": {
   "status": "ok:12",
   "papers": [
    {
-    "title": "Retrieval-Augmented Modular Prompt Tuning for Low-Resource Data-to-Text Generation",
-    "date": "2026-12-18",
-    "authors": "Ruitao Feng, Xudong Hong, Mayank Jobanputra",
-    "summary": "Data-to-text (D2T) generation describes the task of verbalizing data, often given as attribute-value pairs. While this task is relevant for many different data domains beyond the traditionally well-ex",
-    "link": "https://arxiv.org/abs/2612.30538v1"
+    "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+    "date": "2026-12-24",
+    "authors": "Kiymet Akdemir, Yusuf Dalva, Pinar Yanardag",
+    "summary": "Autoregressive world models turn a single reference image into an explorable environment, generating unseen content chunk by chunk as the user navigates. However, while these models allow users to con",
+    "link": "https://arxiv.org/abs/2612.41455v1"
    },
    {
-    "title": "Evaluating Cultural Knowledge and Reasoning in LLMs Through Persian Allusions",
-    "date": "2026-12-18",
-    "authors": "Melika Nobakhtian, Yadollah Yaghoobzadeh, Mohammad Taher Pilehvar",
-    "summary": "Allusion recognition, a task demanding contextual activation of cultural knowledge, serves as a critical test of LLMs' ability to deploy stored information in open-ended, figurative settings. We intro",
-    "link": "https://arxiv.org/abs/2612.30536v1"
+    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+    "date": "2026-12-24",
+    "authors": "Ying Wu, Boxuan Dong, Heshuai Li",
+    "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled",
+    "link": "https://arxiv.org/abs/2612.41454v1"
    },
    {
-    "title": "When to KISS Machine Learning Goodbye? An Experimental Comparison of Alarm-Based Prescriptive Process Monitoring Techniques",
-    "date": "2026-12-18",
-    "authors": "Andreas Metzger, Vincent Dennis Judyanto",
-    "summary": "Alarm-based prescriptive process monitoring techniques augment process-aware information systems with proactive decision support. They raise alarms during ongoing process executions that in turn may t",
-    "link": "https://arxiv.org/abs/2612.30534v1"
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "date": "2026-12-24",
+    "authors": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu",
+    "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use conte",
+    "link": "https://arxiv.org/abs/2612.41450v1"
    },
    {
-    "title": "A Laboratory Model for Studying a Simplified Transformer II",
-    "date": "2026-12-18",
-    "authors": "Natan Kruglyak",
-    "summary": "Our goal is to explore possible mathematical mechanisms behind the operation of Transformers. A Transformer contains many interacting components, including attention, feed-forward networks, residual c",
-    "link": "https://arxiv.org/abs/2612.30526v1"
+    "title": "Strongly Language-Centric Causal World Models",
+    "date": "2026-12-24",
+    "authors": "Shengqu Cai, Jiuhai Chen, Zhiyang Xu",
+    "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a ",
+    "link": "https://arxiv.org/abs/2612.41447v1"
    },
    {
-    "title": "R$^2$-Transfer: Evidence-Grounded Verbal Reflection for Cross-City Few-Shot Forecasting",
-    "date": "2026-12-18",
-    "authors": "Haichen Lyu, Tong Li, Bo Liu",
-    "summary": "Cross-city few-shot forecasting transfers spatio-temporal knowledge to data-scarce cities, yet adaptation under limited target-city feedback faces attribution ambiguity and uncertain edit applicabilit",
-    "link": "https://arxiv.org/abs/2612.30525v1"
+    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+    "date": "2026-12-24",
+    "authors": "Zhexuan Xu, Yuchen Yan, Zuojun Li",
+    "summary": "Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks withi",
+    "link": "https://arxiv.org/abs/2612.41437v1"
    },
    {
-    "title": "Quantum-Inspired Hyperparameter Optimization for Driver Monitoring Models",
-    "date": "2026-12-18",
-    "authors": "Alexander Benítez-Buenache, Aitor Gutiérrez-López, Laia Domingo-Colomer",
-    "summary": "Hyperparameter optimization (HPO) is a computationally demanding stage in developing machine-learning models for advanced driver assistance systems. This study investigates a quantum-inspired HPO fram",
-    "link": "https://arxiv.org/abs/2612.30519v1"
+    "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+    "date": "2026-12-24",
+    "authors": "Guanlin Mo, Kangke Cheng, Hu Ding",
+    "summary": "Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large ",
+    "link": "https://arxiv.org/abs/2612.41435v1"
    },
    {
-    "title": "Averaging Principles for Central Flows at the Edge of Stability",
-    "date": "2026-12-18",
-    "authors": "Francesco Triggiano",
-    "summary": "We use two complementary averaging principles to derive a central flow that governs the macroscopic behavior of gradient descent at the edge of stability. For the stochastic analysis, we introduce a f",
-    "link": "https://arxiv.org/abs/2612.30515v1"
+    "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "date": "2026-12-24",
+    "authors": "Abdelrahman Elsayed, Ahmed Heakl, Abdelrahman Shaker",
+    "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a bloc",
+    "link": "https://arxiv.org/abs/2612.41432v1"
    },
    {
-    "title": "Learning Quantum Boltzmann Machines from Certified Phase-Estimation Gibbs Samplers",
-    "date": "2026-12-18",
-    "authors": "Kourosh Mirsohi",
-    "summary": "Training a fully visible quantum Boltzmann machine (QBM) whose Hamiltonian is linear in its parameters requires Gibbs-state expectation values at each gradient step. Finite-resolution quantum phase es",
-    "link": "https://arxiv.org/abs/2612.30513v1"
+    "title": "Auditing LLM-as-a-Judge Biases in Decision Models",
+    "date": "2026-12-24",
+    "authors": "Wanqiong Deng, Zixiang Xu, Yue Zhao",
+    "summary": "Recent decision models, or System One models, are LLMs trained to judge, which return each option's probability directly. Systems act when a probability crosses a threshold, so a cue that moves it cha",
+    "link": "https://arxiv.org/abs/2612.41429v1"
    },
    {
-    "title": "FlyAudit: Joint Auditing of E-commerce Images with a Decoy-Aware Data Flywheel",
-    "date": "2026-12-18",
-    "authors": "Chenxiao Liu, Jianhu Zhang, Tengteng Kong",
-    "summary": "A product image often forms a shopper's first impression, and a defective one turns the shopper away, so e-commerce platforms check each image against fine-grained visual rules before displaying it. T",
-    "link": "https://arxiv.org/abs/2612.30512v1"
+    "title": "MO-GEPA: Pareto-Aware Multi-Objective Search in Reflective Text Evolution",
+    "date": "2026-12-24",
+    "authors": "Shabnam Hassani, Amin Nikanjam, Soroosh Shahtalebi",
+    "summary": "Large language models are highly sensitive to prompt design, motivating reflective optimization methods that automate prompt refinement. Recent approaches such as GEPA use natural-language reflection ",
+    "link": "https://arxiv.org/abs/2612.41428v1"
    },
    {
-    "title": "Sample the Order, Not the Token: Test-Time Scaling for Masked Diffusion Language Models",
-    "date": "2026-12-18",
-    "authors": "Maryam Hashemzadeh, Jerry Huang, Sarath Chandar",
-    "summary": "Standard test-time scaling methods like temperature-sampled self-consistency are highly effective for autoregressive models, but we show it is not true for masked diffusion language models (dLLMs) wit",
-    "link": "https://arxiv.org/abs/2612.30508v1"
+    "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+    "date": "2026-12-24",
+    "authors": "Mika Littor, Aakanksha Naik, Eric Horvitz",
+    "summary": "Every year, physicians publish thousands of case reports documenting clinical anomalies that extend current understandings of disease, diagnosis, and therapy. These community-curated signals about aty",
+    "link": "https://arxiv.org/abs/2612.41423v1"
    },
    {
-    "title": "JevSched: Empowering Pre-trained System One Models to Solve Shop Scheduling Problems",
-    "date": "2026-12-18",
-    "authors": "Litao Zhang, Rongkai Wang, Ziyi Lu",
-    "summary": "Shop scheduling involves sequential decisions under complex precedence and resource constraints. Pre-trained System One (Sys-1) models assign probabilities to candidate actions, yet their potential fo",
-    "link": "https://arxiv.org/abs/2612.30503v1"
+    "title": "Learning to Trade Efficiently with Financial World Models",
+    "date": "2026-12-24",
+    "authors": "Humzah Merchant, Bradford Levy, Randall Balestriero",
+    "summary": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into pred",
+    "link": "https://arxiv.org/abs/2612.41421v1"
    },
    {
-    "title": "FlashAttention Backward Pass on a NoC-Connected Core Grid",
-    "date": "2026-12-18",
-    "authors": "Bazyli Klockiewicz",
-    "summary": "We describe a scheduling strategy for the causal FlashAttention-2 backward pass that avoids atomic accumulations while perfectly balancing work across cores. We map this schedule onto a rectangular gr",
-    "link": "https://arxiv.org/abs/2612.30497v1"
+    "title": "Optimal Last-Iterate Rates for Strongly Convex Stochastic Gradient Descent",
+    "date": "2026-12-24",
+    "authors": "Filippo de Feo",
+    "summary": "We study the optimal anytime convergence rate of the last iterate of stochastic gradient descent for nonsmooth strongly convex functions with predetermined step sizes. We prove that the optimal dimens",
+    "link": "https://arxiv.org/abs/2612.41420v1"
    }
   ]
  },
@@ -94,53 +94,53 @@
   "libs": [
    {
     "pkg": "openai",
-    "last_month": 405852847,
-    "last_week": 97003907
+    "last_month": 411540257,
+    "last_week": 96062044
    },
    {
     "pkg": "huggingface-hub",
-    "last_month": 321675852,
-    "last_week": 79077074
+    "last_month": 326958854,
+    "last_week": 76004829
    },
    {
     "pkg": "anthropic",
-    "last_month": 216274994,
-    "last_week": 52847783
+    "last_month": 218172091,
+    "last_week": 50510395
    },
    {
     "pkg": "langchain",
-    "last_month": 170930920,
-    "last_week": 43351088
+    "last_month": 175921671,
+    "last_week": 41934955
    },
    {
     "pkg": "litellm",
-    "last_month": 126098976,
-    "last_week": 31430793
+    "last_month": 129489626,
+    "last_week": 30327272
    },
    {
     "pkg": "transformers",
-    "last_month": 116457914,
-    "last_week": 27694888
+    "last_month": 117782569,
+    "last_week": 27993823
    },
    {
     "pkg": "langgraph",
-    "last_month": 61470668,
-    "last_week": 15109045
+    "last_month": 61623554,
+    "last_week": 13882248
    },
    {
     "pkg": "vllm",
-    "last_month": 2979647,
-    "last_week": 654732
+    "last_month": 2968898,
+    "last_week": 718343
    },
    {
     "pkg": "crewai",
-    "last_month": 2458562,
-    "last_week": 601404
+    "last_month": 2523880,
+    "last_week": 619215
    },
    {
     "pkg": "llama-index",
-    "last_month": 1586968,
-    "last_week": 378044
+    "last_month": 1490980,
+    "last_week": 284006
    }
   ]
  }

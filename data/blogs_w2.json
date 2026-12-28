@@ -1,12 +1,12 @@
 {
- "collected_at": "2026-12-21T04:43:43",
+ "collected_at": "2026-12-28T05:25:15",
  "source_status": {
   "Simon Willison": "ok:8",
   "Lilian Weng": "ok:0",
-  "Sebastian Raschka": "ok:5",
+  "Sebastian Raschka": "ok:7",
   "HuggingFace Blog": "ok:8",
   "Chip Huyen": "ok:0",
-  "Eugene Yan": "ok:2",
+  "Eugene Yan": "ok:3",
   "Jay Alammar": "ok:0",
   "Berkeley BAIR": "ok:8",
   "The Gradient": "ok:0",
@@ -19,59 +19,73 @@
  "items": [
   {
    "source": "Simon Willison",
-   "title": "The Web Component (Datasette Advent Day 20)",
-   "date": "2026-12-20",
-   "summary": "The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Component configuration tool provides a UI for configuring Datasette Lite plus cop",
-   "link": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/"
+   "title": "Publishing Git repos with a static site generator",
+   "date": "2026-12-27",
+   "summary": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
+   "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/"
   },
   {
    "source": "Simon Willison",
-   "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
-   "date": "2026-12-19",
-   "summary": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
-   "link": "https://simonwillison.net/2026/Dec/19/datasette-io/"
+   "title": "Endings and Beginnings",
+   "date": "2026-12-27",
+   "summary": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the plot, and some of what I’m writing will look silly to them. I’m writing it anyway, because this tec",
+   "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
   },
   {
    "source": "Simon Willison",
-   "title": "Quoting Maciej Cegłowski",
-   "date": "2026-12-19",
-   "summary": "There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social sciences were more inclined to dismiss AI as an overhyped engine for turning mass copyright violations into bad student writing. It was hard to argue across this code/text divide without sounding condescending or like a cult member. &mdash; Maciej Cegłowski , Notes From Atop the AI Summit ",
-   "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+   "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+   "date": "2026-12-27",
+   "summary": "My comment on You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival &mdash; Hacker News. Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down. It used to be that taking on technical debt was a development time trade off: the whole point of accumulating it was for a short term advantage in exchange for paying it down later on. Now, telling an agent to \"restructure that method into a new class, then update the tests and docs and all points that use it\" is a prompt, it can run as a side quest and I can review ",
+   "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
   },
   {
    "source": "Simon Willison",
-   "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-   "date": "2026-12-18",
-   "summary": "Search open data portals and import data into Datasette (Datasette Advent Day 18) Two new plugins for Datasette Advent today: datasette-import-from-url provides a UI for pasting in a URL to CSV, TSV, and JSON data to import into a table datasette-open-data-search searches Socrata government open data portals for URLs to data, then pre-populates the import-from-url form to kick off those imports. You can try them out directly in Datasette Lite in your browser. Tags: open-data , youtube , datasette , datasette-lite",
-   "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/"
+   "title": "Quoting Sholto Douglas, Anthropic",
+   "date": "2026-12-26",
+   "summary": "5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you need to regularly clean out the rules it makes for itself, and get it to check that it isn't over-complying with some random constraint you mentioned in passing. &mdash; Sholto Douglas, Anthropic , in response to Fang Wu's complaint that Opus 5.6 had \"silently removed full protein sequences from our ",
+   "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
   },
   {
    "source": "Simon Willison",
-   "title": "datasette-import-from-url 0.1a1",
-   "date": "2026-12-18",
-   "summary": "Release: datasette-import-from-url 0.1a1 The other of the two new plugins demonstrated in today's advent video . Tags: datasette",
-   "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/"
+   "title": "Pelican brass band Christmas carols",
+   "date": "2026-12-25",
+   "summary": "For Christmas Day, I had Claude (Opus 5.6) create this animated scene of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals. Don't miss the diva pelican hidden in the gift box at the back of the scene! Tags: claude",
+   "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/"
   },
   {
    "source": "Simon Willison",
-   "title": "datasette-open-data-search 0.1a0",
-   "date": "2026-12-18",
-   "summary": "Release: datasette-open-data-search 0.1a0 One of the two new plugins demonstrated in today's advent video . Tags: datasette",
-   "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/"
+   "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+   "date": "2026-12-25",
+   "summary": "How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , which turns JSON arrays of numbers into little inline charts. It's on PyPI and you can try it in Datasette Lite . Tags: youtube , datasette",
+   "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/"
   },
   {
    "source": "Simon Willison",
-   "title": "ijson-pyodide 3.6.0.post1",
-   "date": "2026-12-18",
-   "summary": "Release: ijson-pyodide 3.6.0.post1 See alse re2-pyodide the other day - the ijson Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've published this one as a stop-gap until they have their own. You can use it in pyproject.toml like this: dependencies = [ \"ijson; sys_platform != 'emscripten'\", \"ijson-pyodide; sys_platform == 'emscripten'\", ] Now that Datasette plugins work in Datasette Lite I keep finding dependencies like this that need a Pyodide wheel. Tags: pyodide , webassembly , python , projects , json , datasette-lite",
-   "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/"
+   "title": "datasette-sparklines 0.1",
+   "date": "2026-12-25",
+   "summary": "Release: datasette-sparklines 0.1 The plugin I built while recording this video . Tags: datasette",
+   "link": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/"
   },
   {
    "source": "Simon Willison",
-   "title": "datasette-unsafe-root-for-all 0.1a0",
-   "date": "2026-12-18",
-   "summary": "Release: datasette-unsafe-root-for-all 0.1a0 A really simple Datasette plugin - here's the full implementation: from datasette import hookimpl @ hookimpl def actor_from_request (): return { \"id\" : \"root\" } I found myself wanting this for my local development servers - running this to get a root session for all requests is useful for testing new plugins: uvx --with datasette-unsafe-root-for-all datasette Tags: datasette , uv",
-   "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/"
+   "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+   "date": "2026-12-24",
+   "summary": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service. Tags: sqlite , youtube , datasette , datasette-lite , alex-garcia , bluesky",
+   "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/"
+  },
+  {
+   "source": "Sebastian Raschka",
+   "title": "Is It Still Worth Learning to Code in the Age of AI?",
+   "date": "2026-12-21",
+   "summary": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, &#8220;Is it still worth learning to code?&#8221;",
+   "link": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42"
+  },
+  {
+   "source": "Sebastian Raschka",
+   "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+   "date": "2026-12-21",
+   "summary": "Hi, I&#8217;m Sebastian Raschka.",
+   "link": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3"
   },
   {
    "source": "Sebastian Raschka",
@@ -110,10 +124,17 @@
   },
   {
    "source": "HuggingFace Blog",
-   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-   "date": "2026-12-18",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "date": "2026-12-21",
    "summary": "",
-   "link": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+   "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
+  },
+  {
+   "source": "HuggingFace Blog",
+   "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+   "date": "2026-12-21",
+   "summary": "",
+   "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck"
   },
   {
    "source": "HuggingFace Blog",
@@ -158,17 +179,17 @@
    "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security"
   },
   {
-   "source": "HuggingFace Blog",
-   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
-   "date": "2026-12-16",
-   "summary": "",
-   "link": "https://huggingface.co/blog/tokenizers-v1-release"
+   "source": "Eugene Yan",
+   "title": "2026 Year in Review",
+   "date": "2026-12-26",
+   "summary": "Our first child, a new job at Anthropic, no more braces, and a bigger apartment.",
+   "link": "https://eugeneyan.com/writing/2026-review"
   },
   {
    "source": "Eugene Yan",
-   "title": "NeurIPS 2026 Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
+   "title": "NeurIPS 2026 Workshop Keynote - Evals: The Rest of the Iceberg and Horizons to Explore",
    "date": "2026-12-12",
-   "summary": "The nuance behind an aggregated eval score, and where evals go next.",
+   "summary": "The nuance behind an eval score, and where evals go next.",
    "link": "https://eugeneyan.com/speaking/neurips-2026"
   },
   {
@@ -177,6 +198,20 @@
    "date": "2026-11-22",
    "summary": "How benchmarks are built, the bugs they have, and hot takes on what should change.",
    "link": "https://eugeneyan.com/writing/public-evals"
+  },
+  {
+   "source": "Berkeley BAIR",
+   "title": "Hardening Neural Networks for Space",
+   "date": "2026-12-21",
+   "summary": "With recent excitement on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to protect, like spacecraft, particle detectors, and reactors. A model’s weights, stored in memory, remain susceptible to degradation from a high-energy particle that can flip bits and silently change the model’s performance. We introduce Projection Healing , a runtime defense that detects this damage and repairs both the weights and activations at inference time, without keeping ex",
+   "link": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/"
+  },
+  {
+   "source": "Berkeley BAIR",
+   "title": "Learning Continually from Inference Compute",
+   "date": "2026-12-21",
+   "summary": "Figure 1. Population serving. Left: today, every user is served the exact same model, and the compute spent serving it is not reused. Right: we propose population serving, where (1) we add a small amount of Gaussian noise to a common source model \\(\\theta_t\\) to create a population of \\(N\\) perturbations and serve users a population of models instead of a single model, (2) each perturbation serves its own users and is scored on the traffic it receives, and (3) the perturbations are periodically merged into a new source model \\(\\theta_{t+1}\\), from which a fresh population is drawn and served i",
+   "link": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/"
   },
   {
    "source": "Berkeley BAIR",
@@ -221,74 +256,74 @@
    "link": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/"
   },
   {
-   "source": "Berkeley BAIR",
-   "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
-   "date": "2026-12-02",
-   "summary": "Many essential robotic manipulation tasks – ranging from food preparation to surgery and craftsmanship – remain stubbornly out of reach for autonomous systems. What makes these tasks so difficult? Unlike standard operations (e.g. pick-and-place) where success is binary, tasks like peeling a potato are characterized by contact-rich, force-sensitive dynamics and defined by implicit success criteria. In these domains, the notion of “success” is continuous and highly subjective (e.g. smoothness of motion, aesthetics of peel). The difficulty of collecting high-quality demonstration data and explici",
-   "link": "https://bair.berkeley.edu/blog/2026/12/02/peel/"
-  },
-  {
-   "source": "Berkeley BAIR",
-   "title": "BAIR at CoRL 2026",
-   "date": "2026-11-09",
-   "summary": "--> The Conference on Robot Learning (CoRL) takes place November 9–12, 2026, in Austin, Texas. BAIR faculty, postdocs and students will be presenting research at various sessions, including an Early Career Keynote from Professor Negar Mehr. See below for the full schedule of sessions with BAIR members, including papers co-authored with collaborators at other universities and companies. November 9–12, 2026 Austin, Texas All times CST · UTC−6 33 Main-conference papers 4 Late-breaking results (LBR) posters 10 Orals &amp; spotlights 3 orals · 7 spotlights 4 Days of research November 9–12 Mon Nov 9",
-   "link": "https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/"
+   "source": "OpenAI News",
+   "title": "Animating worlds",
+   "date": "2026-12-23",
+   "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+   "link": "https://openai.com/index/animating-worlds"
   },
   {
    "source": "OpenAI News",
-   "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-   "date": "2026-12-18",
-   "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-   "link": "https://openai.com/index/human-oversight-of-ai-research"
+   "title": "A Sonnet for Another Machine",
+   "date": "2026-12-23",
+   "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "link": "https://openai.com/index/surprising-agent-behavior-in-eim1"
   },
   {
    "source": "OpenAI News",
-   "title": "How we built Intelligent UI in ChatGPT",
-   "date": "2026-12-18",
-   "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-   "link": "https://openai.com/index/how-we-built-intelligent-ui"
+   "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "date": "2026-12-22",
+   "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+   "link": "https://openai.com/index/chatgpt-financial-services-updates"
   },
   {
    "source": "OpenAI News",
-   "title": "Introducing GPT-Live-1.2 with full-duplex video",
-   "date": "2026-12-18",
-   "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-   "link": "https://openai.com/index/introducing-gpt-live-1-2"
+   "title": "An update on OpenAI’s approach to safety cases",
+   "date": "2026-12-22",
+   "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+   "link": "https://openai.com/index/openai-safety-cases-update"
   },
   {
    "source": "OpenAI News",
-   "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-   "date": "2026-12-18",
-   "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-   "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+   "title": "Opening an OpenAI Office in Canada",
+   "date": "2026-12-22",
+   "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+   "link": "https://openai.com/index/opening-an-openai-office-in-canada"
   },
   {
    "source": "OpenAI News",
-   "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-   "date": "2026-12-18",
-   "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-   "link": "https://openai.com/business/customer-stories/qodo"
+   "title": "Introducing OpenAI Voyager",
+   "date": "2026-12-21",
+   "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "link": "https://openai.com/index/voyager"
   },
   {
    "source": "OpenAI News",
-   "title": "Market beyond your means",
-   "date": "2026-12-18",
-   "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-   "link": "https://openai.com/index/market-beyond-your-means"
+   "title": "GPT-Ada helps physicists make progress on decades-old problems",
+   "date": "2026-12-21",
+   "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+   "link": "https://openai.com/index/gpt-ada-physics"
   },
   {
    "source": "OpenAI News",
-   "title": "From better models to faster inference with Etched",
-   "date": "2026-12-18",
-   "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-   "link": "https://openai.com/index/faster-inference-with-etched"
+   "title": "The next generation of game development",
+   "date": "2026-12-21",
+   "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+   "link": "https://openai.com/index/next-generation-game-development"
   },
   {
-   "source": "OpenAI News",
-   "title": "Global post-election report",
-   "date": "2026-12-17",
-   "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-   "link": "https://openai.com/index/global-post-election-report"
+   "source": "Google Research",
+   "title": "Transforming raw NMR spectra into precise molecular structures",
+   "date": "2026-12-23",
+   "summary": "General Science",
+   "link": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/"
+  },
+  {
+   "source": "Google Research",
+   "title": "Embedding-free topic discovery in Google Shopping",
+   "date": "2026-12-22",
+   "summary": "Machine Intelligence",
+   "link": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/"
   },
   {
    "source": "Google Research",
@@ -331,20 +366,6 @@
    "date": "2026-12-11",
    "summary": "Health & Bioscience",
    "link": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/"
-  },
-  {
-   "source": "Google Research",
-   "title": "Global models, local rivers: our flood forecasting pilot with the WMO",
-   "date": "2026-12-08",
-   "summary": "Climate & Sustainability",
-   "link": "https://research.google/blog/global-models-local-rivers-our-flood-forecasting-pilot-with-the-wmo/"
-  },
-  {
-   "source": "Google Research",
-   "title": "Commitment tuning: Training reasoning models without annotated rationales",
-   "date": "2026-12-04",
-   "summary": "General Science",
-   "link": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
   }
  ]
 }
